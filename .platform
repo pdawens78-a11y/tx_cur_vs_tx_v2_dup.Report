@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "tx_cur_vs_tx_v2_dup"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d4e5b6da-19e7-4351-9f82-16fddaca3626"
+  }
+}
